@@ -1,6 +1,6 @@
 body {
     margin:0;
-    margin-bottom:20%;
+    margin-bottom:10%;
     height:100%;
 }
 nav {
@@ -31,10 +31,20 @@ nav::before {
     justify-content: flex-start;
     align-items: center;
 }
+@media screen and (max-width:400px) {
+    .name {
+        font-size:15px;
+    }
+}
 .links {
     display:flex;
     align-items: center;
     margin-right:20px;
+}
+@media screen and (max-width:400px) {
+    .links {
+        font-size:15px;
+    }
 }
 a {
     color:white;
@@ -55,18 +65,21 @@ input {
 .container {
     padding-top:100px;
     display:flex;
+    flex-wrap:wrap;
     justify-content:center;
     gap:30px;
 }
 .containers {
     padding-top:80px;
     display:flex;
+    flex-wrap:wrap;
     justify-content:center;
     gap:30px;
 }
 .card {
-    width:35vh;
-    height:45vh;
+    width:240px;
+    height:350px;
+    flex:0 0 280px;
     border:none;
     background-color:white;
     border-radius:20px;
@@ -77,6 +90,8 @@ input {
 .card:hover {
     transform:translateY(-5px);
 }
+
+
 img {
     margin:7% 9%;
     width:80%;
@@ -87,11 +102,11 @@ img {
     font-size:15px;
 }
 .btn {
-    padding-left:50px;
-    padding-top:40px;
+    padding-left:20%;
+    padding-top:15%;
 }
 .cart {
-    padding:15px;
+    padding:10%;
     border-radius:20px;
     border:none;
     background-image:linear-gradient(to right,grey,red);
